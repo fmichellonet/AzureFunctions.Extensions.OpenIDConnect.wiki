@@ -1,1 +1,3 @@
-Welcome to the AzureFunctions.Extensions.OpenIDConnect wiki!
+# Summary
+
+## [Token validation](Token-validation.md)
