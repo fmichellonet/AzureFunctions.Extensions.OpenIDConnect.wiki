@@ -1,3 +1,3 @@
 # Summary
 
-## [Token validation](Token-validation.md)
+## [Token validation](Token-validation)
